@@ -1,6 +1,6 @@
-Be sure to not have your local postgres server running.
+_Be sure to not have your local postgres server running or the container will run on different port_
 
-Run : 
+Run these commands : 
 
 `docker compose up` to run the database server
 
