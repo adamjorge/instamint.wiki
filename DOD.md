@@ -1,4 +1,4 @@
-# DOD
+# DOD steps
 
 1.  All features are coded according to team specifications and coding standards. 
 2.  Code is cleanly integrated into the development branch (develop).
