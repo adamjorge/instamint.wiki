@@ -1,10 +1,10 @@
 # Cases
 
-- TSX React components:
+1. TSX React components:
  - File name: kebab-case
  - Component: PascalCase
  - Function: camelCase
-- TS files:
+2. TS files:
  - File name: camelCase
  - Function: camelCase
 
