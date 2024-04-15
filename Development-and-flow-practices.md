@@ -1,3 +1,13 @@
+# Cases
+
+- TSX React components:
+ - File name: kebab-case
+ - Component: PascalCase
+ - Function: camelCase
+- TS files:
+ - File name: camelCase
+ - Function: camelCase
+
 # Format of PRs
 
 Example : `[IN-69] Setup database infrastructure`
